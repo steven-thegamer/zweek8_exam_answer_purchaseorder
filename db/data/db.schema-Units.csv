@@ -1,0 +1,211 @@
+code,description
+%,Percentage
+%O,Per Mille
+D,Days
+CMS,Centimeter/second
+000,Meter/Minute
+PF,Picofarad
+GOH,Gigaohm
+GM3,Gram/cubic meter
+ACR,Acre
+KD3,Kilogram/cubic decimeter
+KML,Kilomole
+NI,Kilonewton
+MN,Meganewton
+MGO,Megaohm
+MHV,Megavolt
+BAG,Bag
+BM2,Becquerels per Square Meter
+BOE,Barrels of Oil Equivalent
+BT,Bottle
+BQ2,Becquerels per square cm
+BQG,Becquerels per gram
+Bqm,Becquerel/Cubic Meter
+RF,Millifarad
+M/M,Mole per Cubic Meter
+M/L,Mole per Liter
+NA,Nanoampere
+C3S,Cubic centimeter/second
+R-U,Nanofarad
+NMM,Newton/square millimeter
+CCK,Cubic Centimeters per Kilogram
+CCM,Cubic centimeter
+CD3,Cubic decimeter
+CM,Centimeter
+CM2,Square centimeter
+COP,Copies
+CV,Case
+CL,Centiliter
+S/M,Siemens per meter
+TOM,Tonne/cubic meter
+VAM,Volt - ampere
+JG,Joules/Gram
+dBA,Decibels (A Weighting)
+dBC,Decibels (C Weighting)
+DEG,Degree
+DGP,ADR DG Exemption Points
+DM,Decimeter
+DR,Drum
+DZ,Dozen
+EA,Each
+EU,Enzyme Units
+EML,Enzyme Units/Milliliter
+FT,Foot
+FT2,Square foot
+FT3,Cubic foot
+G,Gram
+G/L,Gram Active Ingredient/Liter
+GAU,Gram Gold
+GBQ,Gigabecquerel
+GJ,Gigajoule
+GJC,Gigajoule/Kiloliter
+GLI,Gram/liter
+GAL,Gallon (US)
+GPM,Gallons per mile (US)
+GM,Gram/Mole
+GM2,Gram/square meter
+GPH,Gallons per hour (US)
+GRO,Gross
+GAI,Gram Active Ingredient
+H,Hours
+HA,Hectare
+HL,Hectoliter
+",Inch
+"2,Square inch
+"3,Cubic inch
+YR,Years
+JKG,Joule/Kilogram
+JKK,Spec. Heat Capacity
+JMO,Joule/Mole
+CAN,Canister
+CAR,Carton
+KB2,Kilobecquerels per square cm
+KBG,Kilobecquerels per gram
+KBQ,Kilobecquerel
+KEL,Kilogram/Kilowatt-Hour
+KG,Kilogram
+KGJ,Kilogram/Gigajoule
+KGM,Kilogram/Mole
+KGS,Kilogram/second
+KGV,Kilogram/cubic meter
+KAI,Kilogram Active Ingredient
+CRT,Crate
+KJG,Kilojoule/gram
+KJK,Kilojoule/kilogram
+KJM,Kilojoule/Mole
+KKW,Kilogram/Megawatt-Hour
+KM,Kilometer
+KM2,Square kilometer
+KMH,Kilometer/hour
+KMI,Kilograms/Minute
+KMN,Kelvin/Minute
+KMS,Kelvin/Second
+KPA,Kilopascal
+KT,Kiloton
+KVA,Kilovolt - ampere
+KIK,kg Active Ingredient/kg
+L,Liter
+LMI,Liter/Minute
+LA,Liters of Alcohol
+LB,Pound
+AU,Activity unit
+LHK,Liter per 100 km
+002,Length in Meters per Unit
+LMH,Pound/Megawatt-Hour
+LMS,Liter/Mole Second
+LPH,Liter per hour
+M,Meter
+M/S,Meter/second
+M2,Square meter
+M2C,Square meter/cubic centimeter
+M2G,Square meter/gram
+M-2,1/Square Meter
+M2K,Square meter/kilogram
+M2M,Square meter/cubic meter
+M2S,Square meter/second
+M3,Cubic meter
+M3D,Cubic meter/day
+M3S,Cubic meter/second
+MB2,Megabecquerel/sq. centimeter
+MBG,Megabecquerels per gram
+MBQ,Megabecquerel
+MEJ,Megajoule
+MG,Milligram
+MGL,Milligram/liter
+MGQ,Milligram/cubic meter
+MI,Mile
+MI2,Square Mile
+Ml.,Milliinch
+MIN,Minutes
+MIS,Microsecond
+ML,Milliliter
+MLI,Milliliter Active Ingredient
+MM,Millimeter
+MM2,Square millimeter
+MM3,Cubic millimeter
+MNM,Millinewton/meter
+MON,Months
+MPG,Miles per gallon (US)
+MPS,Millipascal second
+M3H,Cubic meter/hour
+MSE,Millisecond
+MS2,Meter/Square Second
+MSH,Millisieverts per hour
+M/H,Meter/Hour
+MVA,Megavolt - ampere
+MWH,Megawatt hour
+NAM,Nanometer
+NCH,Nanogram/Square Centim. Hr
+NM,Newton/meter
+NS,Nanosecond
+OCM,Specific Electrical Resistance
+OM,Specific Electrical Resistance
+OZ,Ounce
+FOZ,Fluid ounce (US)
+P,Points
+PAA,Pair
+PAC,Pack
+PAL,Pallet
+PAS,Pascal second
+PRC,Group proportion
+PDA,Consultant Days
+PMI,1/minute
+PMR,Permeation Rate SI
+PPB,Parts per billion
+PPM,Part per million
+PPT,Parts per trillion
+PRM,Permeation Rate
+PRS,Number of Persons
+PS,Picosecond
+PT,Pint (US)
+QT,Quart (US)
+RHO,Gram/Cubic Centimeter
+RKG,Reciprocal Kilogram
+RQt,Reciprocal Milligram
+ROL,Roll
+PC,Piece
+HR,Hours
+SVH,Sieverts per hour
+SVS,Sieverts per second
+DAY,Days
+TBQ,Terabecquerel
+TEU,Twenty-Foot Equivalent Unit
+TS,Thousands
+tkl,Ton/1000 Liter
+TO,Ton
+TON,US Ton
+USH,Microsieverts per hour
+MSC,Microsiemens per centimeter
+MPL,Millimole per Liter
+VAL,Value-Only Material
+WK,Weeks
+WMK,Heat Conductivity
+WMP,Watt/sqm./parts per billon
+WKY,Evaporation Rate
+YD,Yards
+YD2,Square Yard
+YD3,Cubic yard
+kgb,Kilogram/US Barrel
+lhh,US Pound/Horsepower-Hour
+lht,"US Pound/100,000 Hph"
+lth,US Pounds/1000 Horsepower-Hrs
