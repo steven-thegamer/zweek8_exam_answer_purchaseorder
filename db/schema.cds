@@ -18,6 +18,7 @@ entity Order {
         @readonly
         CreatedBy : String default '47818';
         OrderItem : Composition of many OrderItem on OrderItem.OrderNumber = $self;
+        TotalNetPrice : Decimal(16, 3) @readonly;
         @readonly
         Sent : Boolean default false;
 }

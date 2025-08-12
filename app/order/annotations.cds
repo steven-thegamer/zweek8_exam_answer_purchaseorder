@@ -100,6 +100,33 @@ annotate service.Orders with @(
         },
         TypeImageUrl : 'sap-icon://customer-order-entry',
     },
+    Common.SideEffects#ReactonItemCreationOrDeletion : {
+        $Type : 'Common.SideEffectsType',
+        TargetProperties : [
+            'TotalNetPrice',
+        ],
+        SourceEntities : [
+            OrderItem
+        ],
+    },
+    UI.HeaderFacets : [
+        {
+            $Type : 'UI.ReferenceFacet',
+            Label : '{i18n>Header}',
+            ID : 'i18nHeader',
+            Target : '@UI.FieldGroup#i18nHeader',
+        },
+    ],
+    UI.FieldGroup #i18nHeader : {
+        $Type : 'UI.FieldGroupType',
+        Data : [
+            {
+                $Type : 'UI.DataField',
+                Value : TotalNetPrice,
+                Label : '{i18n>TotalNetPrice}',
+            },
+        ],
+    },
 );
 
 annotate service.Orders with {
@@ -332,4 +359,8 @@ annotate service.Unit with @(
         ],
     }
 );
+
+annotate service.Orders with {
+    TotalNetPrice @Measures.ISOCurrency : '$'
+};
 
